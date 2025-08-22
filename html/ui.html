@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Awanta-V | Shop</title>
+<script src="https://kit.fontawesome.com/ed74d9bf9c.js" crossorigin="anonymous"></script>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<link rel="stylesheet" type="text/css" id="applicationStylesheet" href="css/style.css"/>
+<script id="applicationScript" type="text/javascript" src="js/script.js"></script>
+</head>
+<body class="unselectable">
+    <div id="namecontainer">
+        <div class="background" onclick="closeNamechange()"></div>
+            
+        <div id="namechange">
+      
+        
+            <div id="bg">
+                <svg class="background_j">
+                    <radialGradient id="background_j" spreadMethod="pad" x1="0" x2="0" y1="0" y2="0">
+                        <stop offset="0" stop-color="#0f0000" stop-opacity="1"></stop>
+                        <stop offset="1" stop-color="#0f0000" stop-opacity="1"></stop>
+                    </radialGradient>
+                    <rect id="background_j" rx="0" ry="0" x="0" y="0" width="661" height="316">
+                    </rect>
+                </svg>
+                <svg class="background2_l">
+                    <linearGradient id="background2_l" spreadMethod="pad" x1="0" x2="1" y1="0.499" y2="0.499">
+            
+                    </linearGradient>
+                    <rect id="background2_l" rx="0" ry="0" x="0" y="0" width="661" height="316">
+                    </rect>
+                </svg>
+                <div id="FRAKINVITE">
+                    <span>FAHRZEUG NAME</span>
+                </div>
+            
+            </div>
+            <div id="accept" onclick="updateName()">
+                <div class="acceptbtn" id="acceptbtn"></div>
+                <div id="Annehmen">
+                    <span>Anwenden</span>
+                </div>
+            </div>
+            <input id="carname" placeholder="FAHRZEUG NAME..." maxlength="15">
+        </div>
+	</div>
+   
+    <div class="shop">
+        <div class="main__overlay"></div>
+        <div class="main__header__categories">
+    
+        </div>
+        <div class="main__header">
+            <img class="main__header__img" src="img/cart.png">
+            <span class="main__header__title">FRAKTIONS SHOP</span>
+            <span class="main__header__description">Hier kannst du Autos für deine Fraktion Kaufen, Beachte das ihr diese selbst tunen müsst!</span>
+        </div>
+        <div class="main__keylist">
+            <div class="keylist__box">
+                <span class="keylist__box__name">Schafter V12</span>
+                <span class="keylist__box__count">5x</span>
+                <div class="keylist__box__manage">
+                    <span class="keylist__box__buy"  onclick="addToWarenkorb('`+item.item+`','`+item.price+`','`+item.label+`','`+item.type+`')">VORSCHAU</span>
+                    <span class="keylist__box__price">$ 25.0000</span>
+                    <div class="keylist__box__manage__left" onclick="addToWarenkorb('`+item.item+`','`+item.price+`','`+item.label+`','`+item.type+`')"></div>
+                    <div class="keylist__box__manage__right"></div>
+                </div>
+                <img class="keylist__box__image" src="img/cars/schafter3.png">
+            </div>
+    
+            <div class="keylist__box">
+                <span class="keylist__box__name">Sultan Classic</span>
+                <span class="keylist__box__count">5x</span>
+                <div class="keylist__box__manage">
+                    <span class="keylist__box__buy"  onclick="addToWarenkorb('`+item.item+`','`+item.price+`','`+item.label+`','`+item.type+`')">VORSCHAU</span>
+                    <span class="keylist__box__price">$ 25.0000</span>
+                    <div class="keylist__box__manage__left" onclick="addToWarenkorb('`+item.item+`','`+item.price+`','`+item.label+`','`+item.type+`')"></div>
+                    <div class="keylist__box__manage__right"></div>
+                </div>
+                <img class="keylist__box__image" src="img/cars/sultan2.png">
+            </div>
+    
+            <div class="keylist__box">
+                <span class="keylist__box__name">Revolter</span>
+                <span class="keylist__box__count">5x</span>
+                <div class="keylist__box__manage">
+                    <span class="keylist__box__buy"  onclick="addToWarenkorb('`+item.item+`','`+item.price+`','`+item.label+`','`+item.type+`')">VORSCHAU</span>
+                    <span class="keylist__box__price">$ 25.0000</span>
+                    <div class="keylist__box__manage__left" onclick="addToWarenkorb('`+item.item+`','`+item.price+`','`+item.label+`','`+item.type+`')"></div>
+                    <div class="keylist__box__manage__right"></div>
+                </div>
+                <img class="keylist__box__image" src="img/cars/revolter.png">
+            </div>
+    
+            <div class="keylist__box">
+                <span class="keylist__box__name">Drafter</span>
+                <span class="keylist__box__count">5x</span>
+                <div class="keylist__box__manage">
+                    <span class="keylist__box__buy"  onclick="addToWarenkorb('`+item.item+`','`+item.price+`','`+item.label+`','`+item.type+`')">VORSCHAU</span>
+                    <span class="keylist__box__price">$ 25.0000</span>
+                    <div class="keylist__box__manage__left" onclick="addToWarenkorb('`+item.item+`','`+item.price+`','`+item.label+`','`+item.type+`')"></div>
+                    <div class="keylist__box__manage__right"></div>
+                </div>
+                <img class="keylist__box__image" src="img/cars/Drafter.png">
+            </div>
+    
+            <div class="keylist__box">
+                <span class="keylist__box__name">Jugular</span>
+                <span class="keylist__box__count">5x</span>
+                <div class="keylist__box__manage">
+                    <span class="keylist__box__buy"  onclick="addToWarenkorb('`+item.item+`','`+item.price+`','`+item.label+`','`+item.type+`')">VORSCHAU</span>
+                    <span class="keylist__box__price">$ 25.0000</span>
+                    <div class="keylist__box__manage__left" onclick="addToWarenkorb('`+item.item+`','`+item.price+`','`+item.label+`','`+item.type+`')"></div>
+                    <div class="keylist__box__manage__right"></div>
+                </div>
+                <img class="keylist__box__image" src="img/cars/jugular.png">
+            </div>
+        </div>
+    </div>
+   
+
+</body>
+<script src="nui://game/ui/jquery.js" type="text/javascript"></script>
+<script src="js/app.js"></script>
+</html>

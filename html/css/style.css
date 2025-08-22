@@ -1,0 +1,854 @@
+:root {
+    --awa-black-one: #070617db;
+	--awa-black-sec: #380808;
+	--awa-text-main-color: #550707;
+	--awa-text-sec-color: #be0707;
+	--awa-green: #48FC93;
+	--awa-box-main: #8d71f700;
+	--awa-box-sec: #380808;
+}
+@font-face {
+	font-family: Rajdhani;
+	src: url(Rajdhani-Bold.ttf);
+}
+@font-face {
+	font-family: RajdhaniR;
+	src: url(Rajdhani-Regular.ttf);
+
+}
+
+   
+body{
+	overflow: hidden;
+}
+.main__overlay{
+	position: absolute;
+	width: 1920px;
+	height: 1080px;
+	left: 0px;
+	top: 0px;
+
+	background: radial-gradient(50% 50% at 50% 50%, var(--awa-black-one) 0%, var(--awa-black-sec) 100%);
+}
+
+.main__header__title{
+	position: absolute;
+	width: 458px;
+	height: 46px;
+	left: 239px;
+	top: 104px;
+
+	font-family: 'Rajdhani';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 36px;
+	line-height: 46px;
+	/* identical to box height */
+
+
+	background: linear-gradient(90deg, var(--awa-text-main-color) 0%, var(--awa-text-sec-color) 102.63%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+}
+.main__header__description{
+	position: absolute;
+	width: 262px;
+	height: 36px;
+	left: 239px;
+	top: 147px;
+
+	font-family: 'Rajdhani';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 14px;
+	line-height: 18px;
+
+	color: #696981;
+}
+.main__header__img{
+	position: absolute;
+	width: 116px;
+	height: 107px;
+	left: 306px;
+	top: 89px;
+}
+
+.main__warenkorb__header__title{
+	position: absolute;
+	width: 388px;
+	height: 46px;
+	left: 1309px;
+	top: 104px;
+
+	font-family: 'Rajdhani';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 36px;
+	line-height: 46px;
+	/* identical to box height */
+
+
+	background: linear-gradient(90deg, var(--awa-text-main-color) 0%, var(--awa-text-sec-color) 102.63%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+}
+.main__warenkorb__header__description{
+	position: absolute;
+	width: 262px;
+	height: 36px;
+	left: 1309px;
+	top: 147px;
+
+	font-family: 'Rajdhani';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 14px;
+	line-height: 18px;
+
+	color: #696981;
+}
+
+
+.main__keylist{
+	position: absolute;
+	width: 1730px;
+	height: 786px;
+	left: 239px;
+	top: 205px;
+	overflow-y: scroll;
+}
+
+::-webkit-scrollbar
+{
+	display: none;
+}
+
+
+.keylist__box{
+	position: relative;
+	left: -20px;
+	top: -20px;
+	width: 330px;
+	height: 383px;
+	display: inline-block;
+	margin-left: 20px;
+	margin-top: 20px;
+	border: 1px solid var(--awa-text-sec-color);
+	background: linear-gradient(180deg, var(--awa-box-main) 0%, #var(--awa-box-sec) 100%);
+}
+.keylist__box__name{
+	position: absolute;
+	width: 180px;
+	height: 31px;
+	left: 24px;
+	top: 24px;
+	font-family: 'Rajdhani';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 24px;
+	line-height: 31px;
+	color: var(--awa-text-sec-color);
+}
+.keylist__box__count{
+	position: absolute;
+	width: 180px;
+	height: 31px;
+	left: 224px;
+	top: 24px;
+	text-transform: uppercase;
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	font-weight: 500;
+	font-size: 24px;
+	line-height: 31px;
+	color: #adadad;
+}
+.keylist__box__rename{
+	position: absolute;
+	width: 180px;
+	height: 31px;
+	left: 288px;
+	top: 38px;
+	text-transform: uppercase;
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	font-weight: 500;
+	font-size: 18px;
+	line-height: 31px;
+	color: #adadad;
+}
+
+.keylist__box__grade{
+	position: absolute;
+	width: 180px;
+	height: 31px;
+	left: 295px;
+	top: 12px;
+	text-transform: uppercase;
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	font-weight: 500;
+	font-size: 18px;
+	line-height: 31px;
+	color: #adadad;
+}
+
+.keylist__box__manage{
+	position: absolute;
+	width: 308px;
+	height: 45px;
+	left: 14px;
+	top: 312px;
+
+}
+.keylist__box__manage__left{
+	position: absolute;
+	width: 125px;
+	height: 45px;
+	left: 24px;
+	background: rgba(255, 255, 255, 0.05);
+}
+.keylist__box__manage__right{
+	position: absolute;
+	width: 125px;
+	height: 45px;
+	left: 149px;
+	border: 1px solid rgba(255, 255, 255, 0.25);
+	border-left: none;
+	box-sizing: border-box;
+}
+
+
+.cart__box__buy{
+	position: absolute;
+	width: 308px;
+	height: 45px;
+	left: 14px;
+	top: 712px;
+
+}
+.cart__box__buy__left{
+	position: absolute;
+	width: 155px;
+	height: 45px;
+	left: 19px;
+	background: rgba(255, 255, 255, 0.05);
+}
+.cart__box__buy__right{
+	position: absolute;
+	width: 155px;
+	height: 45px;
+	left: 174px;
+	border: 1px solid rgba(255, 255, 255, 0.25);
+	border-left: none;
+	box-sizing: border-box;
+}
+
+.keylist__box__buy{
+	position: absolute;
+	width: 125px;
+	height: 23px;
+	left: 23px;
+	top: 10px;
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 15px;
+	line-height: 23px;
+	text-align: center;
+	/* identical to box height */
+	z-index: 10;
+	color: rgba(255, 255, 255, 0.55);
+}
+.cart__box__button__bar{
+	position: absolute;
+	width: 155px;
+	height: 23px;
+	left: 23px;
+	top: 10px;
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 15px;
+	line-height: 23px;
+	text-align: center;
+	/* identical to box height */
+	z-index: 10;
+	color: rgba(255, 255, 255, 0.55);
+}
+.cart__box__button__card{
+	position: absolute;
+	width: 155px;
+	height: 23px;
+	left: 173px;
+	top: 10px;
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	text-align: center;
+	font-weight: 600;
+	font-size: 15px;
+	line-height: 23px;
+	/* identical to box height */
+	z-index: 10;
+
+	color: var(--awa-green);
+}
+.keylist__box__price{
+	position: absolute;
+	width: 125px;
+	height: 23px;
+	left: 149px;
+	top: 10px;
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	text-align: center;
+	font-weight: 600;
+	font-size: 15px;
+	line-height: 23px;
+	/* identical to box height */
+	z-index: 10;
+
+	color: var(--awa-green);
+}
+.keylist__box__price2{
+	position: absolute;
+	width: 125px;
+	height: 23px;
+	left: 149px;
+	top: 2px;
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	text-align: center;
+	font-weight: 600;
+	font-size: 13px;
+	line-height: 23px;
+	/* identical to box height */
+	z-index: 10;
+
+	color: var(--awa-green);
+}
+.keylist__box__image{
+	position: absolute;
+	width: 250px;
+	height: 127px;
+	top: 120px;
+	left: 42.5px;
+}
+.keylist__box__image_weapon{
+	position: absolute;
+
+	top: 170px;
+	left: 82.5px;
+}
+.cart__box{
+	position: absolute;
+	width: 372px;
+	height: 786px;
+	left: 1309px;
+	top: 205px;
+	border: 1px solid var(--awa-text-sec-color);	
+	background: linear-gradient(180deg,  var(--awa-box-main) 0%, var(--awa-box-sec)  100%);
+}
+.cart__box__feed{
+	position: absolute;
+	width: 355px;
+	height: 615px;
+	left: 12px;
+	top: 10px;
+	overflow-y: scroll;
+	overflow-x: hidden;
+}
+.cart__box__item{
+	position: relative;
+	margin-top: 5px;;
+	width: 350px;
+	height: 57px;
+	border: 1px solid;
+
+	border: 1px solid var(--awa-text-sec-color);
+	
+	background: linear-gradient(180deg,  var(--awa-box-main) 0%, var(--awa-box-sec)  100%);
+}
+.cart__box__item__name{
+	position: absolute;
+	width: 96px;
+	height: 18px;
+	top: 20px;
+	left: 20px;
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 18px;
+	line-height: 18px;
+	/* identical to box height */
+
+	color: var(--awa-text-sec-color);
+}
+.cart__box__item__count{
+	position: absolute;
+	width: 96px;
+	height: 18px;
+	left: 110px;
+	top: 0px;
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 18px;
+	line-height: 18px;
+	color: #fff;
+}
+.cart__box__item__price{
+	position: absolute;
+	width: 96px;
+	height: 18px;
+	left: 165px;
+	top: 20px;
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 18px;
+	line-height: 18px;
+	color: var(--awa-green);
+	
+}
+.cart__box__remove{
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 270px;
+	top: 20px;
+	color: #fff;
+	text-align: center;
+	background: rgba(255, 255, 255, 0.06);
+}
+.cart__box__add{
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 295px;
+	top: 20px;	
+	color: #fff;
+	text-align: center;
+	background: rgba(255, 255, 255, 0.06);
+}
+.cart__box__delete{
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 320px;
+	top: 20px;
+	font-family: 'RajdhaniR';
+	color: #fff;
+	text-align: center;
+	background: rgba(255, 255, 255, 0.06);
+}
+.cart__box__price__title{
+	position: absolute;
+	width: 140px;
+	height: 18px;
+	top: 650px;
+	left: 10px;
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 18px;
+	line-height: 18px;
+	/* identical to box height */
+	
+	
+	color: #FFFFFF;
+}
+.cart__box__price{
+	position: absolute;
+	width: 407px;
+	height: 46px;
+	top: 670px;
+	left: 10px;
+	
+	font-family: 'Rajdhani';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 36px;
+	line-height: 46px;
+	/* identical to box height */
+	
+	
+	color: var(--awa-green);
+	
+}
+.unselectable {
+	-webkit-user-select: none;
+	-webkit-touch-callout: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}
+.main__header__categories{
+	position: absolute;
+	display: inline-block;
+	width: 649px;
+	height: 73px;
+	left: 563px;
+	top: 131px;
+	z-index: 99;
+}
+.main__header__category{
+	position: relative;
+	width: 55px;
+	height: 23px;
+	left: -20px;
+	top: 0;
+	margin-left: 30px;
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 22px;
+	line-height: 23px;
+	/* identical to box height */
+
+	color: var(--awa-text-sec-color);
+}
+.selected{
+	background: linear-gradient(90deg, var(--awa-text-main-color) 0%, var(--awa-text-sec-color) 102.63%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+	border-bottom: 2px solid var(--awa-text-sec-color);
+}
+
+
+.outro {
+    -webkit-animation: slide-out-right 1.3s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+    animation: slide-out-right 1.3s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}	
+#labor {
+    position: absolute;
+    width: 462px;
+    -webkit-animation: slide-in-right 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+    animation: slide-in-right 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+    height: 121px;
+    left: 1451px;
+    top: 951px;
+    overflow: visible;
+}
+#Gruppe_13 {
+position: absolute;
+width: 462px;
+height: 121px;
+left: 0px;
+top: 0px;
+
+overflow: visible;
+}
+#awantav_1 {
+    position: absolute;
+    width: 462px;
+    height: 121px;
+    left: 0px;
+    top: 0px;
+
+    overflow: visible;
+}
+.awantav_1_j {
+    position: absolute;
+    overflow: visible;
+    width: 462px;
+    border-radius: 5px;
+    border-bottom: 5px cyan solid;
+    height: 121px;
+    background:url('https://cdn.discordapp.com/attachments/826050079319392276/884954365943742494/Unbenannt22.png');
+    left: 0px;
+    top: 0px;
+}
+
+#info {
+    left: 39px;
+    top: 27px;
+    position: absolute;
+    overflow: visible;
+    width: 120px;
+    white-space: nowrap;
+    line-height: 18px;
+    margin-top: 26.5px;
+    text-align: left;
+	font-family: 'RajdhaniR';
+    font-style: normal;
+    font-weight: bold;
+    font-size: 19px;
+    color: rgba(227,227,227,1);
+}
+#logo{
+    position: relative;
+    width: 79px;
+    top: 24px;
+    left: 100px;
+}
+@-webkit-keyframes slide-in-right {
+  0% {
+    -webkit-transform: translateX(1000px);
+            transform: translateX(1000px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: translateX(0);
+            transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes slide-in-right {
+  0% {
+    -webkit-transform: translateX(1000px);
+            transform: translateX(1000px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: translateX(0);
+            transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+
+@-webkit-keyframes slide-out-right {
+	0% {
+	  -webkit-transform: translateX(0);
+			  transform: translateX(0);
+	  opacity: 0;
+	}
+	100% {
+	  -webkit-transform: translateX(1000px);
+			  transform: translateX(1000px);
+  
+	  opacity: 1;
+	}
+  }
+  @keyframes slide-out-right {
+	0% {
+	  -webkit-transform: translateX(0);
+			  transform: translateX(0);
+	  opacity: 0;
+	}
+	100% {
+	  -webkit-transform: translateX(1000px);
+			  transform: translateX(1000px);
+  
+	  opacity: 1;
+	}
+  }
+#namecontainer{
+
+}
+#namechange {
+	position: absolute;
+	z-index: 80;
+	width: 661px;
+	height: 316px;
+	left: 630px;
+	top: 356px;
+	overflow: visible;
+}
+#bg {
+	position: absolute;
+	width: 661px;
+	height: 316px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#background_j {
+	fill: url(#background_j);
+}
+.background_j {
+	filter: drop-shadow(0px 3px 15px rgba(0, 0, 0, 1));
+	position: absolute;
+	overflow: visible;
+	width: 706px;
+	height: 361px;
+	left: 0px;
+	top: 0px;
+}
+#background2_l {
+	fill: url(#background2_l);
+}
+.background2_l {
+	position: absolute;
+	overflow: visible;
+	width: 661px;
+	height: 316px;
+	left: 0px;
+	top: 0px;
+}
+#Logo {
+	position: absolute;
+	width: 106px;
+	height: 106px;
+	left: 278px;
+	top: 0px;
+	overflow: visible;
+}
+#FRAKINVITE {
+	left: 0px;
+	top: 68px;
+	position: absolute;
+	overflow: visible;
+	width: 100%;
+	white-space: nowrap;
+	text-align: center;
+
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	font-weight: normal;
+	font-size: 24px;
+	color: rgba(255,255,255,1);
+}
+#name {
+	top: 175px;
+	position: absolute;
+	overflow: visible;
+	width: 100%;
+	white-space: nowrap;
+	text-align: center;
+
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	font-weight: normal;
+	font-size: 24px;
+	color: rgba(255,255,255,1);
+}
+#accept:hover {
+	box-shadow: 0 0 15px #d30c0c;
+	transition: 500ms;
+}
+#accept {
+	position: absolute;
+	width: 213px;
+	transition: 500ms;
+	height: 43px;
+	left: 225px;
+	top: 229px;
+	overflow: visible;
+}
+#acceptbtn {
+
+	background: linear-gradient(90deg, rgba(126,0,0,0.4990371148459384) 0%, rgba(126,25,0,0.9) 99%);
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.acceptbtn {
+	position: absolute;
+	overflow: visible;
+    width: 213px;
+    height: 43px;
+	left: 0px;
+	top: 0px;
+}
+#Annehmen {
+	left: 63px;
+	top: 13px;
+	position: absolute;
+	overflow: visible;
+	width: 87px;
+	white-space: nowrap;
+	text-align: center;
+
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	font-weight: normal;
+	font-size: 17px;
+	color: rgba(255,255,255,1);
+}
+#decline:hover {
+	transform: scale(1.2);
+	transition: 500ms;
+}
+#decline {
+	position: absolute;
+	width: 213px;
+	height: 43px;
+	left: 353px;
+	top: 229px;
+	transition: 500ms;
+	overflow: visible;
+}
+#declinebtn {
+	fill: rgba(14,14,14,1);
+	stroke: rgba(16,16,16,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.declinebtn {
+	filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 1));
+	position: absolute;
+	overflow: visible;
+	width: 213px;
+    height: 43px;
+	left: 0px;
+	top: 0px;
+}
+#Ablehnen {
+	left: 68px;
+	top: 13px;
+	position: absolute;
+	overflow: visible;
+	width: 77px;
+	white-space: nowrap;
+	text-align: center;
+
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	font-weight: normal;
+	font-size: 17px;
+	color: rgba(255,255,255,1);
+}
+#fraktion {
+	position: absolute;
+	width: 100%;
+	height: 23px;
+	top: 135px;
+	overflow: visible;
+}
+#title {
+	left: 0px;
+	top: 0px;
+	position: absolute;
+	overflow: visible;
+	width: 100%;
+	white-space: nowrap;
+	text-align: center;
+
+	font-family: 'RajdhaniR';
+	font-style: normal;
+	font-weight: normal;
+	font-size: 23px;
+	color: rgba(255,255,255,1);
+}
+#carname{
+	position: absolute;
+	width: 250px;
+	height: 50px;
+	color: #fff;
+	left: 208px;
+	top: 120px;
+	font-size: 18px;
+	background: none;
+	border: none;
+	outline: none;
+	text-align: center;
+	border-bottom: 2px #7e0000 solid;
+}
+.background{
+	position: absolute;
+	z-index: 30;
+	top: 0;
+	left: 0;
+	width: 1920px;
+	height: 1080px;
+	background: rgba(29, 29, 29, 0.5);
+}
